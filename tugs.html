@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Basis Data</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        margin: 20px;
+        background: #f8f8f8;
+      }
+      header {
+        background: #006400;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        border-radius: 8px;
+      }
+      nav {
+        margin: 15px 0;
+        text-align: center;
+      }
+      nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #006400;
+        font-weight: bold;
+      }
+      article {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+      footer {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 0.9em;
+      }
+      .btn-link {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: #006400;
+        color: white;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Catatan Belajar Basis Data</h1>
+      <p>Tugas pertama kuliah Basis Data — ditulis ala blog pribadi</p>
+    </header>
+
+    <nav>
+      <a href="#post1">Harapan</a>
+      <a href="#post2">Basis Data</a>
+      <a href="#post3">Conceptual DB</a>
+      <a href="#post4">Physical Model</a>
+      <a href="#post5">Primary & Foreign Key</a>
+      <a href="#post6">Relation di ERD</a>
+    </nav>
+
+    <article id="post1">
+      <h2>Post 1: Harapan Saya dari Kuliah Basis Data</h2>
+      <p>
+        Kalau jujur, saya pribadi berharap kuliah Basis Data ini bisa bikin saya
+        ngerti gimana sih data itu disimpan dan diatur biar rapi. Soalnya di
+        zaman sekarang, hampir semua aplikasi pasti butuh database. Dari
+        aplikasi belanja online, media sosial, sampai sistem absensi kampus pun
+        pasti pakai database.
+      </p>
+      <p>
+        Jadi, harapan saya setelah ikut mata kuliah ini: saya bisa ngerti
+        dasar-dasar database, bisa bikin desain database sendiri, dan paling
+        penting bisa nulis query SQL tanpa bingung lagi. Intinya, semoga ilmunya
+        bisa kepakai juga di dunia kerja nanti.
+      </p>
+    </article>
+
+    <article id="post2">
+      <h2>Post 2: Apa Itu Basis Data?</h2>
+      <p>
+        Kalau dengar kata “basis data”, sebenarnya simpel banget: basis data itu
+        tempat buat nyimpen data biar nggak berantakan. Bayangin aja kayak
+        lemari arsip digital. Bedanya, kalau lemari butuh tenaga buat
+        bongkar-bongkar, basis data bisa dicari cepat dengan bantuan komputer.
+      </p>
+      <p>
+        Contoh sehari-hari: akun Instagram kita, data belanja di e-commerce,
+        atau daftar mahasiswa di kampus—semua itu ada di database. Nah, biar
+        database bisa dipakai, biasanya kita butuh DBMS (Database Management
+        System) kayak MySQL, PostgreSQL, atau Oracle. Jadi, basis data itu
+        ibarat “otaknya” aplikasi yang kita pakai tiap hari.
+      </p>
+    </article>
+
+    <article id="post3">
+      <h2>Post 3: Apa Itu Conceptual DB?</h2>
+      <p>
+        Sebelum bikin database beneran di komputer, biasanya kita mulai dari
+        gambaran besarnya dulu. Nah, di sinilah <i>Conceptual Database</i> alias
+        model konseptual berperan. Jadi, ini semacam peta atau blueprint yang
+        nunjukin entitas (objek penting), atribut (detail entitas), dan hubungan
+        antar entitas.
+      </p>
+      <p>
+        Contohnya, kalau bikin sistem kampus: ada entitas <b>Mahasiswa</b>,
+        <b>Dosen</b>, sama <b>Mata Kuliah</b>. Relasinya bisa “Mahasiswa
+        mengambil Mata Kuliah” atau “Dosen mengajar Mata Kuliah”. Biasanya
+        digambar pakai ERD (Entity Relationship Diagram). Dengan model ini, kita
+        bisa ngerti dulu alur datanya sebelum nyemplung ke teknis.
+      </p>
+    </article>
+
+    <article id="post4">
+      <h2>Post 4: Apa Itu Physical Model?</h2>
+      <p>
+        Nah, setelah kita punya model konseptual, langkah selanjutnya adalah
+        bikin versi teknisnya, yaitu <i>Physical Model</i>. Kalau tadi baru
+        blueprint, sekarang udah masuk tahap nyata: bikin tabel, ngatur kolom,
+        kasih tipe data, bikin <i>primary key</i> sama <i>foreign key</i>.
+      </p>
+      <p>
+        Contoh gampang: entitas Mahasiswa tadi jadi tabel dengan kolom NIM,
+        Nama, dan Alamat. Entitas Mata Kuliah jadi tabel lain, lalu ada tabel
+        tambahan buat nyimpen data KRS. Nah, model fisik ini yang akhirnya kita
+        implementasikan di MySQL atau PostgreSQL, biar database bisa jalan
+        sesuai rencana.
+      </p>
+    </article>
+
+    <article id="post5">
+      <h2>Post 5: Apa Itu Primary Key, Foreign Key, dan Candidate Key?</h2>
+      <p>
+        <b>Primary Key</b> adalah atribut unik di setiap tabel yang digunakan
+        untuk mengidentifikasi satu baris data secara unik.
+      </p>
+      <p>
+        <b>Foreign Key</b> adalah atribut yang menghubungkan satu tabel dengan
+        tabel lain (biasanya merujuk ke Primary Key tabel lain).
+      </p>
+      <p>
+        <b>Candidate Key</b> adalah semua atribut yang bisa dijadikan Primary
+        Key, karena nilainya unik.
+      </p>
+
+      <h3>Contoh penerapan pada ERD:</h3>
+      <ul>
+        <li>Tabel <b>Mahasiswa</b>: Primary Key = NIM</li>
+        <li>Tabel <b>Dosen</b>: Primary Key = NIDN</li>
+        <li>Tabel <b>MataKuliah</b>: Primary Key = Kode_MK</li>
+        <li>
+          Tabel <b>KRS</b>: Foreign Key = NIM (dari Mahasiswa) & Kode_MK (dari
+          MataKuliah)
+        </li>
+        <li>Tabel <b>Nilai</b>: Candidate Key = {NIM, Kode_MK}</li>
+      </ul>
+
+      <p><b>5 contoh lainnya:</b></p>
+      <ol>
+        <li>
+          Primary Key: id_barang, id_transaksi, id_pelanggan, id_karyawan,
+          id_supplier
+        </li>
+        <li>
+          Foreign Key: id_pelanggan di tabel Transaksi, id_barang di tabel
+          DetailTransaksi, id_dosen di tabel Jadwal, id_karyawan di tabel Gaji,
+          id_supplier di tabel Barang
+        </li>
+        <li>Candidate Key: NIK, No_KTP, Email, Nomor HP, Username</li>
+      </ol>
+    </article>
+
+    <article id="post6">
+      <h2>Post 6: Apa Itu Relation pada ERD?</h2>
+      <p>
+        Relation adalah hubungan antara dua atau lebih entitas di dalam ERD
+        (Entity Relationship Diagram). Relation menunjukkan bagaimana data di
+        tabel saling terhubung.
+      </p>
+      <p>Ada tiga jenis relasi utama:</p>
+      <ul>
+        <li>
+          <b>One-to-One (1:1)</b> — satu entitas berhubungan dengan satu entitas
+          lain.
+        </li>
+        <li>
+          <b>One-to-Many (1:N)</b> — satu entitas berhubungan dengan banyak
+          entitas lain.
+        </li>
+        <li>
+          <b>Many-to-Many (M:N)</b> — banyak entitas di satu tabel berhubungan
+          dengan banyak entitas di tabel lain.
+        </li>
+      </ul>
+
+      <p><b>Mengapa many-to-many tidak baik digunakan?</b></p>
+      <p>
+        Karena relasi many-to-many membuat data jadi sulit dikelola dan rawan
+        duplikasi. Biasanya, relasi ini dipecah menjadi dua relasi one-to-many
+        dengan tabel penghubung (tabel relasi). Misalnya: relasi antara
+        Mahasiswa dan MataKuliah bisa dipecah menjadi tabel KRS yang berisi NIM
+        dan Kode_MK.
+      </p>
+    </article>
+
+    <footer>
+      <p>
+        © 2025 - Catatan Kuliah Basis Data |
+        <a href="https://www.ubpkarawang.ac.id" class="btn-link" target="_blank"
+          >Kunjungi UBP Karawang</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
